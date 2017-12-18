@@ -1,4 +1,5 @@
-## **SDK Startup RiotException (Resolved)**  
+## **SDK Startup RiotException**  
+
 `2017-12-08 10:19:46,833 ERROR [org.hobbit.core.components.AbstractCommandReceivingComponent] - <Exception while trying to handle incoming command.>
 org.apache.jena.riot.RiotException: [line: 1, col: 1 ] document doesn't start with a valid json element : null
 at org.apache.jena.riot.system.ErrorHandlerFactory$ErrorHandlerStd.error(ErrorHandlerFactory.java:128)
